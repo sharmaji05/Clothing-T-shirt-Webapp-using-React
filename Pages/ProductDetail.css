@@ -1,0 +1,9 @@
+.product-detail-card{
+  align-items: center;
+  max-width: 850px;
+  margin: auto;
+}
+.product-image{
+  width: 220px;
+  height: 220px;
+}
